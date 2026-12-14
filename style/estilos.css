@@ -1,0 +1,87 @@
+.contenedor {
+    background-color: rgb(16, 196, 46);
+    width: 1005px;
+    height: auto;
+    margin: 0 auto;
+    border-style: double;
+}
+.titulo {
+    background-color: rgb(12, 70, 22);
+    width: 1000px;
+    height: 150px;
+    margin: 0 auto;
+    border-style: groove;
+    text-align: center;
+}
+.menu {
+    background-color: rgb(12, 70, 22);
+    width: 1000px;
+    height: 75px;
+    margin: 0 auto;
+    border-style: groove;
+}
+.lista{
+    list-style: none;
+    margin: 20px;
+    padding: 0;
+    justify-content: center;
+    display: flex;
+}
+.lista li{
+    margin: 0;
+}    
+.lista li a{
+    display: block;
+    padding: 10px 50px;
+    color: rgb(30, 174, 199);
+    text-decoration: none;
+}
+.lista li a:hover{
+    background-color: chocolate;
+    color: rgb(1, 6, 7);
+}
+.lista li a:active{
+    background-color: blue;
+    color: rgba(230, 226, 18, 0.74);
+}
+.bienvenida {
+    background-color: rgb(30, 174, 199);
+    width: 490px;
+    float: left;
+    margin-left: 20px;
+    margin: auto;
+    height: 390px;
+    border-style: groove;
+    text-align: center;
+}
+.informacion {
+    background-color: rgb(30, 174, 199);
+    width: 490px;
+    float: right;
+    margin-right: 20px;
+    margin: 0 auto;
+    height: 1700px;
+    border-style: groove;
+    text-align: center;
+}
+.pie {
+    background-color: rgb(12, 70, 22);
+    width: 1000px;
+    height: 150px;
+    clear: both;
+    margin: 0 auto;
+    border-style: groove;
+    text-align: center;
+}
+.img1 {
+    width: 400px;
+    height: 300px;
+    border-style: groove;
+    float: center;
+    border-radius: 25px;
+}
+.sustitucion {
+    width: 490px;
+    height: 390px;
+    object-fit: fill;
+}
